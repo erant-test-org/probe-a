@@ -1,0 +1,6 @@
+name: localact
+runs:
+  using: composite
+  steps:
+    - run: echo local-ok
+      shell: bash
