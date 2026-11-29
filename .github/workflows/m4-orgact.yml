@@ -1,0 +1,7 @@
+name: m4-orgact
+on: workflow_dispatch
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: erant-test-org/probe-b/act@main
