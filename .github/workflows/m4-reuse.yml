@@ -1,0 +1,5 @@
+name: m4-reuse
+on: workflow_dispatch
+jobs:
+  j:
+    uses: erant-test-org/probe-b/.github/workflows/reuse.yml@main
